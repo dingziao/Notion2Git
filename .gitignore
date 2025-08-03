@@ -1,0 +1,23 @@
+# Configuration files with secrets
+config.json
+
+# Backup directory
+backup/
+
+# Log files
+log.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

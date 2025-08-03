@@ -1,0 +1,13 @@
+{
+    "git": {
+        "repository_url": "https://github.com/username/repo.git",
+        "branch": "main",
+        "username": "your_username",
+        "email": "your@email.com",
+        "token": "ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "local": {
+        "source_dir": "/path/to/notion/data",
+        "save_dir": "backup"
+    }
+}
